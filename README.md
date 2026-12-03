@@ -1,33 +1,35 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="NÉBULA — Estúdio de experiências digitais" width="100%" />
+<img src=".github/readme/banner.svg" alt="NÉBULA: estúdio de experiências digitais" width="100%">
 
-<br />
-<br />
+<br>
 
-<img src="https://img.shields.io/badge/status-online-bafe02?style=for-the-badge&labelColor=050506" alt="status" />
-<img src="https://img.shields.io/badge/three.js-r160-efe8dc?style=for-the-badge&logo=threedotjs&logoColor=efe8dc&labelColor=050506" alt="three.js" />
-<img src="https://img.shields.io/badge/GSAP-3.12-e8a25c?style=for-the-badge&logo=greensock&logoColor=e8a25c&labelColor=050506" alt="gsap" />
-<img src="https://img.shields.io/badge/Lenis-1.1-e5806a?style=for-the-badge&labelColor=050506" alt="lenis" />
-<img src="https://img.shields.io/badge/build-zero-9c9aa2?style=for-the-badge&labelColor=050506" alt="zero build" />
+<p>O site de um estúdio fictício de experiências digitais, <b>sem framework e sem build</b>: vídeo do Google Flow no topo, orbe de vidro líquido em WebGL e rolagem cinematográfica.</p>
 
-<br />
+<a href="https://nebulaproject-nu.vercel.app"><img src="https://img.shields.io/badge/ver_ao_vivo-nebulaproject--nu.vercel.app-bafe02?style=for-the-badge&labelColor=0b0b0c" alt="Ver o site ao vivo"></a>
+
+<img src="https://img.shields.io/badge/three.js-r160-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=threedotjs&logoColor=bafe02" alt="three.js r160">
+<img src="https://img.shields.io/badge/GSAP-3.12-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=greensock&logoColor=bafe02" alt="GSAP 3.12">
+<img src="https://img.shields.io/badge/Lenis-1.1-1a1a1c?style=for-the-badge&labelColor=0b0b0c" alt="Lenis 1.1">
+<img src="https://img.shields.io/badge/Google_Flow-Veo-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=google&logoColor=bafe02" alt="Google Flow Veo">
+
+<br>
 
 <sub>
 
-**[Manifesto](#-manifesto)** &nbsp;✦&nbsp; **[Galeria](#-galeria)** &nbsp;✦&nbsp; **[Por dentro](#-por-dentro)** &nbsp;✦&nbsp; **[Rodando](#-rodando-localmente)** &nbsp;✦&nbsp; **[Deploy](#-deploy)** &nbsp;✦&nbsp; **[Créditos](#-créditos)**
+**[Manifesto](#-manifesto)** &nbsp;·&nbsp; **[Galeria](#-galeria)** &nbsp;·&nbsp; **[Por dentro](#-por-dentro)** &nbsp;·&nbsp; **[Rodando localmente](#-rodando-localmente)** &nbsp;·&nbsp; **[Deploy](#-deploy)** &nbsp;·&nbsp; **[Créditos](#-créditos)**
 
 </sub>
 
 </div>
 
-<br />
+<br>
 
-<img src="assets/hero.jpg" alt="Hero do site NÉBULA com o orbe 3D" width="100%" />
+<a href="https://nebulaproject-nu.vercel.app"><img src="assets/hero.jpg" alt="Hero do Nébula com o orbe de vidro e o anel de partículas" width="100%"></a>
 
-<br />
+<br>
 
-## ✦ Manifesto
+## ◆ Manifesto
 
 > *Acreditamos que cada interface é um pequeno universo.*
 > *Ela deve respirar, reagir e lembrar de quem a toca.*
@@ -63,7 +65,7 @@ Responsivo de 375px a 4K, respeita `prefers-reduced-motion`, funciona sem a cena
 
 <br />
 
-## ✦ Galeria
+## ◆ Galeria
 
 <table>
 <tr>
@@ -95,7 +97,7 @@ Responsivo de 375px a 4K, respeita `prefers-reduced-motion`, funciona sem a cena
 
 <br />
 
-## ✦ Por dentro
+## ◆ Por dentro
 
 ```mermaid
 flowchart LR
@@ -217,7 +219,7 @@ nebula/
 
 <br />
 
-## ✦ Rodando localmente
+## ◆ Rodando localmente
 
 Não há build nem dependências: as bibliotecas vêm de CDN. Basta servir a pasta, porque os módulos ES não funcionam via `file://`.
 
@@ -229,7 +231,7 @@ Depois abra **http://localhost:5173**.
 
 <br />
 
-## ✦ Deploy
+## ◆ Deploy
 
 [![Deploy com Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fgabrielnovaesdev%2FNebula)
 
@@ -237,7 +239,7 @@ Como o projeto é estático, use **Framework Preset → Other**, sem comando de 
 
 <br />
 
-## ✦ Créditos
+## ◆ Créditos
 
 <table>
 <tr>
@@ -265,4 +267,14 @@ Gabriel Novaes ([@gabrielnovaesdev](https://github.com/gabrielnovaesdev))
 
 <div align="center">
 <sub>Feito com poeira de estrelas em São Paulo &nbsp;✦&nbsp; 23°33′S · 46°38′O</sub>
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.github.io/portfolio/">Portfólio</a></sub>
+
 </div>
