@@ -212,9 +212,8 @@ nebula/
 ├── styles.css      ← tokens, tema claro/escuro, layout responsivo
 ├── main.js         ← loader, rolagem, cursor, canvases, coreografia GSAP
 ├── scene.js        ← cena Three.js de reserva (orbe, anel, poeira) + shaders GLSL
-├── fontes.html     ← comparação das opções tipográficas
 ├── vercel.json     ← cache dos assets na Vercel
-└── assets/         ← vídeo do hero, banner e capturas deste README
+└── assets/         ← vídeo do hero e capturas deste README
 ```
 
 <br />
@@ -275,6 +274,6 @@ Gabriel Novaes ([@gabrielnovaesdev](https://github.com/gabrielnovaesdev))
 
 <div align="center">
 
-<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.github.io/portfolio/">Portfólio</a></sub>
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.vercel.app/">Portfólio</a></sub>
 
 </div>
